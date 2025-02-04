@@ -14,4 +14,4 @@
 **References:**
 1. Palatty, Nivedita. “81 Phishing Attack Statistics 2025: The Ultimate Insight.” Jan. 2025, _Astra_, https://www.getastra.com/blog/security-audit/phishing-attack-statistics/
 2. Badescu, Ruxandra. “Phishing Threats in the Age of Social Media: A User-Centric Approach.” _Informatica Economica_, vol. 28, no. 4, Dec. 2024, pp. 83–101. _EBSCOhost_, https://doi-org.cobalt.champlain.edu/10.24818/issn14531305/28.4.2024.07.
-3. Fitch, Jason. “Why is Social Engineering Effective?” Mar. 2024 _Purplesec_, https://purplesec.us/learn/why-social-engineering-works/
+3. Fitch, Jason. “Why is Social Engineering Effective?” Mar. 2024, _Purplesec_, https://purplesec.us/learn/why-social-engineering-works/
