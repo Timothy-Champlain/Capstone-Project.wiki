@@ -3,3 +3,9 @@
 *[[Topic 1 - Social Engineering and Phishing]]
 
 *[[Topic 2 - Create a Secure Password Manager]]
+
+## Literature Review
+
+## Methodology
+
+## Progress Reports
