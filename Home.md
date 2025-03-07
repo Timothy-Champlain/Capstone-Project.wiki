@@ -5,6 +5,7 @@
 *[[Topic 2 - Create a Secure Password Manager]]
 
 ## Literature Review
+*[[Literature Review]]
 
 ## Methodology
 
