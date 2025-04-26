@@ -1,6 +1,6 @@
 # Methods and Experiments for Social Engineering and Phishing in Champlain College
 
-Data Generation:
+# Data Generation:
 
 QR Codes throughout campus
 
@@ -16,7 +16,7 @@ Based on survey questions
 
 ![methodology graphic 1st draft](https://github.com/user-attachments/assets/1eeb6bc9-8926-4733-b17f-3ca774ce60c4)
 
-Locations:
+# Locations:
 
 Fireside Lounge Bulletin Board
 CCM each Floor Bulletin Board
@@ -35,18 +35,18 @@ Door to Door advertising at club events
 Some locations can have multiple QR codes w/ different themes to have a “wider net”.
 
 
-Data Storage
+# Data Storage
 
 Timestamped files w/ Location/Hall?
 Survey data stored within files on storage server (ubuntu?)
 No personally identifiable info will be stored
 Automated discord bot that notifies us of hits
-\# of hits per day
+number of hits per day
 Total hits
 Hits in each section
 
 
-Poster Theme ideas:
+# Poster Theme ideas:
 
 Win Free Ice Cream Survey
 Cybersecurity Skill/Awareness Test
@@ -60,7 +60,7 @@ Interest for PAX/GDC Event Shuttle
 
 
 
-Web Panel:
+# Web Panel:
 
 Shows activity (Recent scans)
 Grand Total for scans
@@ -74,7 +74,7 @@ Least popular poster theme
 
 
 
-SERVER SETUP
+# SERVER SETUP
 
 Server VM 1: Ubuntu Server
 
