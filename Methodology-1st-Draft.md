@@ -41,7 +41,7 @@ Timestamped files w/ Location/Hall?
 Survey data stored within files on storage server (ubuntu?)
 No personally identifiable info will be stored
 Automated discord bot that notifies us of hits
-# of hits per day
+\# of hits per day
 Total hits
 Hits in each section
 
