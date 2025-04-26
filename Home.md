@@ -1,15 +1,16 @@
 # Team Phish Phood's CCC-410 Capstone Wiki
 ## Capstone Topic Ideas
-*[[Topic 1 - Social Engineering and Phishing]]
+* [[Topic 1 - Social Engineering and Phishing]]
 
-*[[Topic 2 - Create a Secure Password Manager]]
+* [[Topic 2 - Create a Secure Password Manager]]
 
 ## Literature Review
-*[[Literature Review]]
+* [[Literature Review]]
 
 ## Methodology
-*[[Methodology]]
+* [[Methodology 1st Draft]]
+* [[Methodology]]
 
 ## Progress Reports
 
-*[[Progress Report 1 - Social Engineering and Phishing]]
+* [[Progress Report 1 - Social Engineering and Phishing]]
