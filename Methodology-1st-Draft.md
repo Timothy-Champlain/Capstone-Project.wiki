@@ -1,9 +1,11 @@
 # Methods and Experiments for Social Engineering and Phishing in Champlain College
 
+![methodology graphic 1st draft](https://github.com/user-attachments/assets/1eeb6bc9-8926-4733-b17f-3ca774ce60c4)
 
 Data Generation:
 
 QR Codes throughout campus
+
 Data when scanned:
 Timestamp
 Theme
