@@ -8,5 +8,6 @@
 *[[Literature Review]]
 
 ## Methodology
+*[[Methodology]]
 
 ## Progress Reports
