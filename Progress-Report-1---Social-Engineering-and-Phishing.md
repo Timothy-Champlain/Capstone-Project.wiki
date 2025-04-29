@@ -6,6 +6,7 @@ This week, We prepared some potential poster graphics to lure students and poten
 * - includes but isn't limited to most popular poster theme, and least popular poster theme
 
 # Project Plan
+* Learn python to build functionality into discord bot.
 
 
 
