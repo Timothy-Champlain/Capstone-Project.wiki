@@ -11,7 +11,7 @@ QR Scan storage should be on Ubuntu server so Apache Host can read these files a
 This server would also run the discord bot (coded in python) that would alert us when we get hits through our QR codes/posters.
 
 Discord bot would notify us of:
-* # of hits per day
+* Number of hits per day
 * Total hits
 * Hits in each section
 
