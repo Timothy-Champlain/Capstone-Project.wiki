@@ -16,3 +16,7 @@ This server would also run the discord bot (coded in python) that would alert us
 * Web Browser
 
 This workstation would be able to connect directly to our site (So others would be unable to outside of our VMs) and our web panel would be available to the browser of this workstation.
+
+## Misc
+* Purchase domain via namecheap or other domain registration site.
+* Domain would provide outside access to our site with credentials.
