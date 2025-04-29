@@ -2,6 +2,8 @@ This week, We prepared some potential poster graphics to lure students and poten
 
 * Created some [[Poster Graphics]] for use in Champlain's various halls and campuses
 * Came up with a [[Server Setup]] for use as a database, host, and server of any collected information
+* Came up with a web panel of information that displayed recent activity, grand total for scan, a heatmap for hits and where they were
+* - includes but isn't limited to most popular poster theme, and least popular poster theme
 
 # Project Plan
 
