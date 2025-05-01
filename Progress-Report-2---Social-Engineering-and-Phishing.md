@@ -1,4 +1,4 @@
-This week, We are looking into finalizing the QR code functionality, how webpages will work and how they collect and transfer data, clarifying what type of data will be collected, and what are we going to do with that data. Once this is completed the data will go through the processes found in [[Data Storage]]
+This week, We are looking into finalizing the QR code functionality, how webpages will work and how they collect and transfer data, clarifying what type of data will be collected, and what are we going to do with that data.
 
 * finalizing how [[QR Codes]] will work for the project
 * Figuring out the technology of the [[Web Pages]] for the data collection
