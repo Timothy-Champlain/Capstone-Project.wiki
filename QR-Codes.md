@@ -1,3 +1,7 @@
 # QR Codes
 
 ## Usage
+
+QR Codes in this project will be the connective tissue when phishing other users. It will be how we know we are successful in luring people into doing, clicking, or scanning things they would otherwise not, and how we are able to interact with their devices in order to gather the information necessary to complete this project.
+
+QR Codes are always going to be on a poster, in a non-distracting section of the graphic, so the user is able to read and understand the graphic, then scan the QR code. They will they report this information.
