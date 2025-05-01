@@ -5,9 +5,16 @@
 QR Codes in this project will be the connective tissue when phishing other users. It will be how we know we are successful in luring people into doing, clicking, or scanning things they would otherwise not, and how we are able to interact with their devices in order to gather the information necessary to complete this project.
 
 QR Codes are always going to be on a poster, in a non-distracting section of the graphic, so the user is able to read and understand the graphic, then scan the QR code. The QR code will record and report this information to the database, which stores many elements, which will all be specified in [[Data Collection]].
+
 ## QR Codes and locations
 
-Each QR code will be assigned to their own poster, which then directs the user to the poster's survey. 
+Each QR code will be assigned to their own poster, which then directs the user to the poster's survey. Each poster created will have their target audience determined by the location of where the poster will be put up. We will organize the QR Codes by the poster they're assigned to , and the location of the poster. For example, for ITS/CS students, we would put up those posters on the Third/Second Floor of Joyce, and the First Floor of Freeman Hall.
+
+These posters do not need to be specifically target towards a certain major of students as well. Putting up surveys/graphics that target a specific demographic can also include students that go to the dining hall, or partake in club activities at Fireside, or Lakeside Campus. This section will go over all locations that we are planning on putting up posters, and the QR codes assigned to each location.
+
+
+
+
 
 
 ## Sending Data to Web Server
