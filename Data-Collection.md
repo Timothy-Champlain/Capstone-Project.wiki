@@ -2,7 +2,7 @@
 
 ## Usage
 
-In our project, in order to prove that we are phishing our users, We will be collecting their data. We will do this in two ways: we will be collecting data through our [[QR Codes]], and we will be using information from the surveys we put out in our QR codes to further bolster the data that we have.
+In our project, in order to prove that we are phishing our users, We will be collecting their data. We will do this in two ways: we will be collecting data through our [[QR Codes]], and we will be using information from the surveys we put out in our QR codes to further bolster the data that we have. Once this is completed, the data will go through the processes found in [[Data Storage]].
 
 ## QR Codes
 
