@@ -4,13 +4,14 @@ When looking at our data, it is important to know what we are doing with the dat
 
 **The intention of this project is to see how susceptible students are to phishing, the dangers of scanning a QR code in passing, and to potentially serve as a benchmark for future projects within social engineering for cybersecurity.**
 
-The information we are looking for when defining and interpreting this data is:
+The questions we are looking for when defining and interpreting this data is:
 
 * Which majors scanned the QR code the most?
 * Which locations were scanned the most? Were there any hotspots or locations with a lot of traffic? Why so?
 * To what degree was each survey (if applicable) completed? Were they filled out to completion? Or was the form filled out halfway?
 * Were other methods of advertising this phishing scam worth attempting? Was putting them up on the wall the only method that garnered tangible results?
-* 
+* Was there any days/weeks/months where scans happened more often than usual? How so?
+* What type of improvements can be made? To what degree would each improvement impact the project?
 
 
 
