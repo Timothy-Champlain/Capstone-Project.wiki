@@ -58,7 +58,7 @@ These posters do not need to be specifically targeted towards a certain major of
 * Generic QR Code Placeholder
 
 **Leahy Center**
-*ITS/CS QR Code Placeholder
+* ITS/CS QR Code Placeholder
 
 
 
