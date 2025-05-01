@@ -10,7 +10,6 @@ Each QR code will be assigned to their own poster, which then directs the user t
 
 ## Graphic Example
 
-![QR Code is placed on a](https://github.com/user-attachments/assets/28d07e80-328e-423c-9bbf-f2dc99e3790e)
-
+![QR Code Graphic Example](https://github.com/user-attachments/assets/28d07e80-328e-423c-9bbf-f2dc99e3790e)
 
 ## Workflow Example
