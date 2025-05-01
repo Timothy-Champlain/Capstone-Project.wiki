@@ -14,3 +14,4 @@ Each QR code will be assigned to their own poster, which then directs the user t
 
 ## Workflow Example
 
+![QR Code Workflow Example](https://github.com/user-attachments/assets/fe76ce7d-da44-45b9-8692-56883ee18397)
