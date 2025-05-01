@@ -13,13 +13,15 @@ Each QR code will be assigned to their own poster, which then directs the user t
 These posters do not need to be specifically target towards a certain major of students as well. Putting up surveys/graphics that target a specific demographic can also include students that go to the dining hall, or partake in club activities at Fireside, or Lakeside Campus. This section will go over all locations that we are planning on putting up posters, and the QR codes assigned to each location.
 
 ### CCM
+**Second Floor**
+* Game QR Code Placeholder
+*
 
 ### IDX
-
 **Fireside**
 * Generic QR Code Placeholder
 
-**3rd Floor Exit**
+**Cafeteria**
 * Generic QR Code Placeholder
 
 ### Ireland
@@ -30,8 +32,7 @@ These posters do not need to be specifically target towards a certain major of s
 **Second Floor, Third Floor**
 * ITS/CS QR Code Placeholder
 
-** First Floor**
-* Generic QR Code Placeholder
+**First Floor**
 * Game QR Code Placeholder
 
 ### Library
@@ -39,7 +40,6 @@ These posters do not need to be specifically target towards a certain major of s
 * Generic QR Code Placeholder
 
 ### Lakeside
-
 **Esports Room, Dining Hall**
 * Generic QR Code Placeholder
 
