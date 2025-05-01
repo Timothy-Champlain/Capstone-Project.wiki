@@ -1,1 +1,3 @@
 # QR Codes
+
+## Usage
