@@ -6,4 +6,12 @@ When looking at our data, it is important to know what we are doing with the dat
 
 The information we are looking for when defining and interpreting this data is:
 
+* Which majors scanned the QR code the most?
+* Which locations were scanned the most? Were there any hotspots or locations with a lot of traffic? Why so?
+* To what degree was each survey (if applicable) completed? Were they filled out to completion? Or was the form filled out halfway?
+* Were other methods of advertising this phishing scam worth attempting? Was putting them up on the wall the only method that garnered tangible results?
 * 
+
+
+
+What this doesn't mean is finding out who is the "best" or the "worst" at falling for a phishing scam. We are using this information to see what types of people, and the locations that they are most vulnerable to making decisions like scanning a random poster on the wall. 
