@@ -16,16 +16,35 @@ These posters do not need to be specifically target towards a certain major of s
 
 ### IDX
 
+**Fireside**
+* Generic QR Code Placeholder
+
+**3rd Floor Exit**
+* Generic QR Code Placeholder
+
 ### Ireland
+**All Floors**
+* Business QR Code Placeholder
 
 ### Joyce
+**Second Floor, Third Floor**
+* ITS/CS QR Code Placeholder
+
+** First Floor**
+* Generic QR Code Placeholder
+* Game QR Code Placeholder
 
 ### Library
+**All Floors**
+* Generic QR Code Placeholder
 
 ### Lakeside
 
-* Generic QR Code
+**Esports Room, Dining Hall**
+* Generic QR Code Placeholder
 
+**Leahy Center**
+*ITS/CS QR Code Placeholder
 
 
 
