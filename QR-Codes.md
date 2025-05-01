@@ -6,6 +6,11 @@ QR Codes in this project will be the connective tissue when phishing other users
 
 QR Codes are always going to be on a poster, in a non-distracting section of the graphic, so the user is able to read and understand the graphic, then scan the QR code. The QR code will record and report this information to the database, which stores many elements, which will all be specified in [[Data Collection]].
 
+In our research, we were considering using a Model 2 QR code because it is the most popular design. In reality, there are a lot of options for QR codes that we were able to choose from. SQRC QR codes might come in handy if we need to add additional functionality exclusive to the project team members, but also requires its own QR code scanner, all in all, unnecessary in practice. 
+
+![Model 1 and Model 2 QR Code](https://github.com/user-attachments/assets/ea677f78-9ded-4013-b9f3-9a2bd02e6c1b)
+
+
 ## QR Codes and locations
 
 Each QR code will be assigned to their own poster, which then directs the user to the poster's survey. Each poster created will have their target audience determined by the location of where the poster will be put up. We will organize the QR Codes by the poster they're assigned to, and the location of the poster. For example, for ITS/CS students, we would put up those posters on the Third/Second Floor of Joyce, and the First Floor of Freeman Hall.
