@@ -9,3 +9,5 @@ QR Codes are always going to be on a poster, in a non-distracting section of the
 Each QR code will be assigned to their own poster, which then directs the user to the poster's survey, and also records a nonintrusive amount of information that we will be able to use and analyze. 
 
 ## Graphic Example
+
+## Workflow Example
