@@ -7,7 +7,7 @@ This week, We are looking into finalizing the QR code functionality, how webpage
 
 # Project Plan
 * Complete Methodology - The methodology will have the basis of our project in writing so we are able to move on from designing the project and prepare to do some live testing starting the Fall semester.
-*
+* 
 
 
 
