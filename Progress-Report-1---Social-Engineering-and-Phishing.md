@@ -7,6 +7,8 @@ This week, We prepared some potential poster graphics to lure students and poten
 
 # Project Plan
 * Learn python to build functionality into discord bot.
+* Continue working on components of phishing process to further proceed on methodology.
+* Going back on all content to be as specific as possible, making sure everything is as exact as necessary, so the project can be recreated reasonably.
 
 
 
