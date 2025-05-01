@@ -5,7 +5,8 @@ This week, we are adding some clarifying information to our QR codes and it's fu
 * Updated [[Web Pages]] to include how it will be storing and receiving information.
 
 # Project Plan
-* 
+* Continue building backend for website and qr code
+* Start building web server and discord bot
 
 
 
