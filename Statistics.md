@@ -13,6 +13,6 @@ The questions we are looking for when defining and interpreting this data is:
 * Was there any days/weeks/months where scans happened more often than usual? How so?
 * What type of improvements can be made? To what degree would each improvement impact the project?
 
-# Clarity
+## Clarity
 
 What this doesn't mean is finding out who is the "best" or the "worst" at falling for a phishing scam. We are using this information to see what types of people, and the locations that they are most vulnerable to making decisions like scanning a random poster on the wall. 
