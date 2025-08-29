@@ -5,5 +5,6 @@ This week...
 * Lorem Ipsum
 
 # Project Plan
+
 * Lorem Ipsum
 * Lorem Ipsum
